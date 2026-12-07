@@ -7,6 +7,4 @@ public record UserResponseDto(
 ) { }
 
 
-    private Long userId;
-    private String username;
-}
+
